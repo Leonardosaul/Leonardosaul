@@ -19,6 +19,9 @@
   <a href="https://www.linkedin.com/in/leonardosaul">
     <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
+  <a href="https://leonardo-alcala-dev.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portafolio-Web-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
 </p>
 
 </div>
